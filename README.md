@@ -14,8 +14,9 @@ Open [localhost:8080](http://localhost:8080/). Stop the server with **Ctrl+C**.
 
 ## Update the site
 
-- `index.html` contains the homepage and The Artist section.
-- `galleries/<gallery-name>/index.html` contains each collection’s description and artwork links.
+- `en/index.html` and `ru/index.html` contain the English and Russian homepages and artist sections.
+- Each language has a `galleries/<gallery-name>/index.html` page for every collection. Use the same gallery slug in both languages and keep the language switcher and alternate links paired.
+- The root homepage and the original `galleries/` pages redirect to their English counterparts.
 - `assets/collections/` contains artwork previews and full-resolution files. Keep the **Download original** links pointed at the full-resolution files.
 - `style.css` contains shared styles. `site.js` handles common interactions and `collection-viewer.js` controls the artwork viewer.
 - `CNAME` defines the custom domain. `.nojekyll` tells GitHub Pages to serve the static files directly.
