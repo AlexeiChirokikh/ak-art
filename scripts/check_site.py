@@ -31,7 +31,9 @@ class Page(HTMLParser):
 
 
 def main():
-    paths = [ROOT / "index.html", *sorted((ROOT / "galleries").rglob("*.html"))]
+    paths = [ROOT / "index.html"]
+    for directory in ("en", "ru"):
+        paths.extend(sorted((ROOT / directory).rglob("*.html")))
     pages = {path: Page(path) for path in paths}
     errors = []
     checked = 0

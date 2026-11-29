@@ -183,3 +183,18 @@ body.viewer-open { overflow: hidden; }
   .collection-meta { margin-top: 36px; }
   .collection-page .viewer-navigation { gap: 6px; }
 }
+
+.navigation { gap: 16px; }
+.language-switcher { flex: 0 0 auto; gap: 12px; }
+.language-switcher a[aria-current="page"] { border-color: var(--ink); font-weight: 700; }
+
+@media (max-width: 700px) {
+  .navigation { gap: 12px; }
+  .navigation nav { gap: 12px; }
+}
+
+@media (max-width: 380px) {
+  .navigation { padding-inline: 4%; gap: 8px; }
+  .navigation nav { gap: 8px; }
+  .navigation .monogram { font-size: 24px; }
+}
