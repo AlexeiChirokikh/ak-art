@@ -151,6 +151,7 @@ body.viewer-open { overflow: hidden; }
 .work-preview .open-icon { width: 34px; height: 34px; bottom: 10px; right: 10px; color: var(--ink); }
 .work-preview .open-icon svg { width: 16px; height: 16px; }
 .collection-work figcaption { margin-top: 12px; padding: 13px 0; }
+.collection-work figcaption:has(.artwork-description) { border-bottom: 1px solid var(--line); }
 .collection-work h2 { font-size: 20px; line-height: 1.25; overflow-wrap: anywhere; }
 .collection-work-number { display: block; font: 12px/1.4 monospace; color: var(--muted); }
 .artwork-description { max-width: 60ch; margin: 10px 0 0; color: #383d37; font-size: 14px; line-height: 1.68; }
