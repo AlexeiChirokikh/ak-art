@@ -20,8 +20,7 @@ nav span { font-size: 9px; color: var(--muted); margin-left: 5px; }
 .nav-note { font-size: 11px; text-transform: uppercase; display: flex; gap: 18px; align-items: center; }
 .hero { position: relative; height: min(560px, 65svh); min-height: 330px; background: #5b666b; overflow: hidden; color: #fff; }
 .hero-art { display: block; width: 100%; height: 100%; border: 0; padding: 0; background: transparent; }
-.hero-art img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 46%; transition: transform 1s; }
-.hero-art:hover img { transform: scale(1.025); }
+.hero-art img { display: block; width: 100%; height: 100%; object-fit: contain; }
 .hero::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(180deg, rgba(0,0,0,.16) 0%, transparent 35%, rgba(0,0,0,.52) 100%); }
 .intro-line { position: absolute; top: 26px; left: 3.5%; right: 3.5%; display: flex; justify-content: space-between; font-size: 10px; text-transform: uppercase; pointer-events: none; z-index: 1; }
 .hero-caption { position: absolute; bottom: 25px; left: 3.5%; right: 3.5%; display: flex; align-items: flex-end; justify-content: space-between; pointer-events: none; z-index: 1; }
