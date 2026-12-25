@@ -1,6 +1,5 @@
 const viewer = document.querySelector('#viewer');
 const image = document.querySelector('#viewer-img');
-const download = document.querySelector('#viewer-download');
 const close = document.querySelector('#close-viewer');
 const items = [...document.querySelectorAll('.collection-work')];
 let selected = 0;
@@ -10,11 +9,8 @@ function show(index) {
   selected = (index + items.length) % items.length;
   const item = items[selected];
   const preview = item.querySelector('[data-preview]');
-  const original = item.querySelector('a[download]');
   image.src = preview.dataset.preview;
   image.alt = preview.querySelector('img').alt;
-  download.href = original.href;
-  download.download = original.download;
   document.querySelector('#viewer-title').textContent = preview.dataset.workLabel;
   document.querySelector('#viewer-count').textContent = (selected + 1) + ' / ' + items.length;
 }
